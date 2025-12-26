@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.page{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+.left-side {
+    width: 30%;
+    height: 100vh;
+    background-color: #ffffff;
+    padding: 60px;
+    box-sizing: border-box;
+}
+h2{
+    margin-bottom: 25px;
+}
+
+.right-side {
+    width: 70%;
+    height: 100vh;
+    background-image: url("https://appclick.ng/portal/uploads/school_content/login_image/1690229717-162752723964bedbd546018!Stay-Ahead-in-the-Coding-World-with-These-Programming-Laptop-2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: #000000;
+}
+
+.forgot-password {
+    margin-top: 10px;
+    font-size: 14px;
+}
